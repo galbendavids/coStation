@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+httpx
+python-jose[cryptography]
+pydantic
+python-dotenv
+requests
+beautifulsoup4
+spotipy
